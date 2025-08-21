@@ -1,0 +1,6 @@
+station_id,station_name,latitude,longitude,number_of_docks,installation_date,city,region,country
+1,Bike Station A,46.0511,14.5051,30,2015-01-01,Ljubljana,Slovenia,SI
+2,Bike Station B,46.0512,14.5052,20,2015-01-02,Ljubljana,Slovenia,SI
+3,Bike Station C,46.0513,14.5053,25,2015-01-03,Ljubljana,Slovenia,SI
+4,Bike Station D,46.0514,14.5054,15,2015-01-04,Ljubljana,Slovenia,SI
+5,Bike Station E,46.0515,14.5055,10,2015-01-05,Ljubljana,Slovenia,SI
